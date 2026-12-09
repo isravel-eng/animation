@@ -31,8 +31,8 @@ Step 7: Save and run the application
 ```
 /*
 Program to display animation operation”.
-Developed by: R.Akshaya 
-Registeration Number :212223220005
+Developed by: ISRAVEL Y
+Registeration Number :212225240054
 */
 ```
 ### ACTIVITY_MAIN.XML:
